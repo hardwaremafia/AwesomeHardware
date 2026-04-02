@@ -1,4 +1,5 @@
 # AwesomeHardware
+- [submission-site-discovery](https://github.com/SeeleAI/submission-site-discovery) - Automated discovery of product submission sites, launch directories, and distribution channels for indie hackers.
 List of resources for building Hardware products.
 
 > The list is 🚧 under construction 🚧. Feel free to [add your suggestion](https://github.com/hardwaremafia/AwesomeHardware/edit/master/README.md). Don't worry much about right categorization as of now, the list will be properly reorganised later.
