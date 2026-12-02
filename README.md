@@ -7,6 +7,7 @@ List of resources for building Hardware products.
 
 **Mechanical Engineering**
 - [Awesome Mechanical Engineering Resources](https://github.com/m2n037/awesome-mecheng) - Awesome Mechanical Engineering Resources - maintained by [Mukunda Madhava Nath](https://github.com/m2n037/)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics hardware, components and software resource guide maintained by BotsTest.
 
 **Embedded Systems**
 - [Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap) - A roadmap for those who want to build a career as an Embedded Systems Engineer, along with a curated list of learning resources - maintained by [Meysam Parvizi](https://github.com/m3y54m)
