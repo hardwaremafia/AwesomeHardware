@@ -20,3 +20,4 @@ List of resources for building Hardware products.
 
 **Uncategorized**
 - [VSS: Beginners Guide to Building a Hardware Hacking Lab](https://voidstarsec.com/hw-hacking-lab/vss-lab-guide)
+- [PCB RFQ Package Builder](https://tovior.com/resources/rfq-package-builder/) - Free browser-based checklist and spec-sheet builder to prepare Gerber, stackup, controlled-impedance, and acceptance notes before sending boards to fabrication.
